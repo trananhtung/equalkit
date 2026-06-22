@@ -1,6 +1,6 @@
 {
   "name": "equalkit",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Tiny, type-safe deep equal and deep clone — handles Map, Set, Date, RegExp, typed arrays, and circular references. Zero dependencies.",
   "keywords": [
     "deep-equal",
